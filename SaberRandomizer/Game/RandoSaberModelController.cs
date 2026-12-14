@@ -61,10 +61,10 @@ internal class RandoSaberModelController : SaberModelController, IColorable, IPr
     public void SetColor(Color color)
     {
         this.color = color;
-        saberInstance?.SetColor(color);
+        saberInstance?.SetSpecificColor(color);
         foreach (var trail in customTrailInstances)
         {
-            trail.SetColor(color);
+            trail.SetSpecificColor(color);
         }
     }
 }
